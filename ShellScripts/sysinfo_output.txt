@@ -1,13 +1,13 @@
 System Information Report
 Author: Netra Gupta
 Roll Number: 2601410051
-Date: Thu Dec 10 18:37:19 UTC 2026
+Date: Thu Dec 10 18:39:40 UTC 2026
 CPU Information:
 CPU(s):                                  2
 On-line CPU(s) list:                     0,1
 Memory Information:
                total        used        free      shared  buff/cache   available
-Mem:           7.8Gi       2.0Gi       270Mi        66Mi       5.9Gi       5.8Gi
+Mem:           7.8Gi       2.0Gi       259Mi        66Mi       5.9Gi       5.8Gi
 Swap:             0B          0B          0B
 Top 3 CPU Processes:
     PID COMMAND         %CPU
